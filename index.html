@@ -1,465 +1,192 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شركة الاخلاص | تنظيف أفران ومجالس وستائر بالرياض</title>
+<meta name="description" content="شركة الاخلاص: تنظيف الأفران والمجالس والستائر في الرياض. تواصل معنا عبر واتساب واحصل على عرض سعر سريع.">
+<meta name="theme-color" content="#0b3b3c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
 
-<title>شركة المسلم | عزل الخزانات والأسطح بالرياض</title>
-<meta name="description" content="شركة المسلم لعزل الأسطح والخزانات بالرياض. استفد من خصم 30% وضمان 10 سنوات. تواصل معنا الآن.">
-<meta name="theme-color" content="#082b45">
-
-<!-- TikTok Pixel Code Start -->
-<script>
-!function (w, d, t) {
-  w.TiktokAnalyticsObject=t;
-  var ttq=w[t]=w[t]||[];
-  ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"];
-  ttq.setAndDefer=function(t,e){
-    t[e]=function(){
-      t.push([t[e]].concat(Array.prototype.slice.call(arguments,0)))
-    }
-  };
-  for(var i=0;i<ttq.methods.length;i++){
-    ttq.setAndDefer(ttq,ttq.methods[i]);
-  }
-  ttq.instance=function(t){
-    for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++){
-      ttq.setAndDefer(e,ttq.methods[n]);
-    }
-    return e
-  };
-  ttq.load=function(e,n){
-    var r="https://analytics.tiktok.com/i18n/pixel/events.js",
-    o=n&&n.partner;
-    ttq._i=ttq._i||{};
-    ttq._i[e]=[];
-    ttq._i[e]._u=r;
-    ttq._t=ttq._t||{};
-    ttq._t[e]=+new Date;
-    ttq._o=ttq._o||{};
-    ttq._o[e]=n||{};
-    n=document.createElement("script");
-    n.type="text/javascript";
-    n.async=true;
-    n.src=r+"?sdkid="+e+"&lib="+t;
-    e=document.getElementsByTagName("script")[0];
-    e.parentNode.insertBefore(n,e);
-  };
-
-  ttq.load('DBQQQE3C77U6EIDLNB7G');
-  ttq.page();
-}(window, document, 'ttq');
-</script>
-<!-- TikTok Pixel Code End -->
+<!-- ====== TikTok Pixel: الصق كود البيكسل هنا (بدل هذا التعليق بالكامل) ====== -->
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+:root{
+  --ink:#0b3b3c;
+  --ink-2:#14595a;
+  --mint:#d9f2ea;
+  --foam:#f4fbf8;
+  --gold:#f2b84b;
+  --wa:#25d366;
+  --text:#16302f;
+  --muted:#5b7473;
+  --card:#ffffff;
+  --line:#dcebe6;
 }
-
-body {
-    font-family: Tahoma, Arial, sans-serif;
-    background: #f5f8fa;
-    color: #17364b;
-    line-height: 1.8;
+@media (prefers-color-scheme: dark){
+  :root{--foam:#0a2627;--card:#0f3334;--text:#e8f6f1;--muted:#9bbab4;--line:#1c4a4a;--mint:#12403f}
 }
-
-.container {
-    width: 92%;
-    max-width: 1100px;
-    margin: auto;
-}
-
-/* Header */
-
-header {
-    background: #082b45;
-    padding: 17px 0;
-    border-bottom: 3px solid #16c5a0;
-}
-
-.logo {
-    text-align: center;
-    color: white;
-    font-size: 26px;
-    font-weight: bold;
-}
-
-.logo span {
-    color: #16c5a0;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',system-ui,'Segoe UI',Tahoma,sans-serif;background:var(--foam);color:var(--text);line-height:1.7;padding-bottom:84px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
 
 /* Hero */
-
-.hero {
-    background: linear-gradient(145deg, #082b45, #12617a);
-    color: white;
-    text-align: center;
-    padding: 65px 15px;
-}
-
-.offer {
-    display: inline-block;
-    background: #16c5a0;
-    color: #082b45;
-    padding: 8px 25px;
-    border-radius: 30px;
-    font-size: 18px;
-    font-weight: bold;
-    margin-bottom: 20px;
-}
-
-.hero h1 {
-    font-size: 36px;
-    line-height: 1.6;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    max-width: 720px;
-    margin: 0 auto 22px;
-    font-size: 18px;
-    color: #e0edf3;
-}
-
-.warranty {
-    display: inline-block;
-    padding: 12px 24px;
-    border: 1px solid #16c5a0;
-    border-radius: 12px;
-    background: rgba(255,255,255,.08);
-    font-size: 18px;
-    font-weight: bold;
-}
+.hero{background:var(--ink);color:#fff;padding:calc(22px + env(safe-area-inset-top,0px)) 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset-inline-start:-60px;bottom:-90px;width:240px;height:240px;border-radius:50%;border:34px solid rgba(255,255,255,.06)}
+.hero::before{content:"";position:absolute;inset-inline-end:-40px;top:70px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(242,184,75,.35),transparent 70%)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;position:relative;z-index:1}
+.brand i{width:34px;height:34px;border-radius:10px;background:var(--gold);display:grid;place-items:center}
+.brand svg{width:20px;height:20px}
+.hero h1{font-size:clamp(32px,9vw,44px);line-height:1.2;font-weight:900;margin:34px 0 14px;position:relative;z-index:1}
+.hero h1 span{display:block;color:var(--gold)}
+.hero p{font-size:17px;color:#cfe6e0;max-width:34ch;position:relative;z-index:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px;position:relative;z-index:1}
+.chips b{font-weight:500;font-size:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:5px 12px;border-radius:99px}
 
 /* Buttons */
-
-.buttons {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 28px;
-}
-
-.btn {
-    display: inline-block;
-    text-decoration: none;
-    padding: 15px 28px;
-    border-radius: 12px;
-    font-size: 17px;
-    font-weight: bold;
-    min-width: 220px;
-    transition: .2s;
-}
-
-.btn:hover {
-    transform: translateY(-3px);
-}
-
-.whatsapp {
-    background: #20c76b;
-    color: white;
-}
-
-.call {
-    background: white;
-    color: #082b45;
-}
-
-/* Sections */
-
-.section {
-    padding: 55px 0;
-}
-
-.section-title {
-    text-align: center;
-    color: #082b45;
-    font-size: 29px;
-    margin-bottom: 12px;
-}
-
-.section-desc {
-    text-align: center;
-    color: #718493;
-    margin-bottom: 32px;
-}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#04361a;font-weight:900;font-size:18px;text-decoration:none;padding:15px 22px;border-radius:16px;box-shadow:0 8px 22px -8px rgba(37,211,102,.7);transition:transform .15s,background .15s;font-family:inherit}
+.btn:hover{background:#2fe173}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,.fab:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.btn svg{width:24px;height:24px;flex:none}
+.hero .btn{position:relative;z-index:1}
+.hero .btn.pulse{animation:pulse 2.4s ease-out 1.2s 3}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
 
 /* Services */
+.services{margin-top:-34px;position:relative;z-index:2;display:grid;gap:14px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 14px 30px -18px rgba(11,59,60,.35)}
+.svc-top{display:flex;gap:14px;align-items:center;margin-bottom:8px}
+.ico{width:52px;height:52px;border-radius:16px;background:var(--mint);display:grid;place-items:center;flex:none}
+.ico svg{width:28px;height:28px;stroke:var(--ink-2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h2{font-size:21px;font-weight:900;line-height:1.3}
+.svc p{color:var(--muted);font-size:15.5px;margin-bottom:14px}
+.svc .btn{font-size:16px;padding:12px 18px;border-radius:14px;box-shadow:none}
 
-.services {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-}
+/* Why */
+.why{padding:38px 0 8px}
+.why h3{font-size:22px;font-weight:900;margin-bottom:14px}
+.why ul{list-style:none;display:grid;gap:10px}
+.why li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.why li::before{content:"";flex:none;width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--ink-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
 
-.service {
-    background: white;
-    padding: 30px 22px;
-    border-radius: 18px;
-    text-align: center;
-    box-shadow: 0 5px 20px rgba(0,0,0,.06);
-    border: 1px solid #e5edf2;
-}
+/* Steps */
+.steps{margin:34px 0 0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.steps h3{font-size:20px;font-weight:900;margin-bottom:12px}
+.steps ol{list-style:none;counter-reset:s;display:grid;gap:10px}
+.steps li{counter-increment:s;display:flex;gap:12px;align-items:center;font-size:16px}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:10px;background:var(--gold);color:#3a2800;font-weight:900;display:grid;place-items:center}
 
-.service-icon {
-    font-size: 45px;
-    margin-bottom: 10px;
-}
+/* Final CTA */
+.final{text-align:center;padding:44px 0 30px}
+.final h3{font-size:25px;font-weight:900;line-height:1.35;margin-bottom:6px}
+.final p{color:var(--muted);margin-bottom:18px}
+footer{text-align:center;color:var(--muted);font-size:13.5px;padding:0 0 16px}
 
-.service h3 {
-    color: #08718a;
-    font-size: 23px;
-    margin-bottom: 10px;
-}
-
-.service p {
-    color: #6c7f8d;
-    font-size: 15px;
-}
-
-/* Advantages */
-
-.advantages {
-    background: #eaf3f6;
-}
-
-.advantages-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 15px;
-    max-width: 850px;
-    margin: auto;
-}
-
-.advantage {
-    background: white;
-    padding: 18px;
-    text-align: center;
-    border-radius: 12px;
-    font-weight: bold;
-    color: #16485e;
-}
-
-.check {
-    color: #16b895;
-    margin-left: 7px;
-}
-
-/* Offer section */
-
-.special-offer {
-    background: #082b45;
-    padding: 50px 15px;
-    text-align: center;
-    color: white;
-}
-
-.special-offer h2 {
-    font-size: 29px;
-    margin-bottom: 12px;
-}
-
-.special-offer p {
-    color: #d6e7ed;
-    font-size: 17px;
-}
-
-/* Footer */
-
-footer {
-    background: #061d30;
-    color: #b9cbd5;
-    text-align: center;
-    padding: 18px;
-    font-size: 13px;
-}
-
-/* Mobile */
-
-@media(max-width:650px) {
-    .hero {
-        padding: 48px 12px;
-    }
-
-    .hero h1 {
-        font-size: 27px;
-    }
-
-    .hero p {
-        font-size: 15px;
-    }
-
-    .buttons {
-        flex-direction: column;
-    }
-
-    .btn {
-        width: 100%;
-    }
-
-    .services,
-    .advantages-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .section-title {
-        font-size: 24px;
-    }
-
-    .special-offer h2 {
-        font-size: 24px;
-    }
-}
+/* Floating bar */
+.fab{position:fixed;inset-inline:14px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:532px;margin-inline:auto;z-index:20;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#04361a;font-weight:900;font-size:18px;text-decoration:none;padding:15px;border-radius:18px;box-shadow:0 12px 28px -8px rgba(0,0,0,.45)}
+.fab svg{width:24px;height:24px}
+@media (prefers-reduced-motion:reduce){.hero .btn.pulse{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
-
 <body>
 
-<header>
-    <div class="container">
-        <div class="logo">
-            شركة <span>المسلم</span>
-        </div>
-    </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.38 4 15.01c0 2.12.55 4.18 1.6 6L4 29l8.2-1.56a12.03 12.03 0 0 0 3.84.62C22.68 28.06 28 22.68 28 16.05 28 9.4 22.7 3 16.04 3Zm0 22.03c-1.2 0-2.38-.2-3.5-.6l-.5-.17-4.86.93.95-4.74-.22-.5a9.93 9.93 0 0 1-1.5-5.2c0-5.5 4.5-9.97 10.03-9.97 5.44 0 9.9 4.42 9.9 9.9 0 5.55-4.5 10.35-10.3 10.35Zm5.5-7.45c-.3-.15-1.78-.88-2.06-.98-.27-.1-.47-.15-.67.15-.2.3-.77.98-.95 1.18-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.4-1.5-.9-.8-1.5-1.8-1.67-2.1-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.62-.92-2.22-.24-.58-.5-.5-.67-.5h-.57c-.2 0-.52.08-.8.38-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.1 4.5.7.3 1.27.5 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.17-1.43-.07-.12-.27-.2-.57-.35Z"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><i><svg viewBox="0 0 24 24" fill="#3a2800"><path d="M12 2l2.2 6.3L21 10l-6.8 1.7L12 18l-2.2-6.3L3 10l6.8-1.7L12 2zM19 15l1 2.6 2.6 1-2.6 1L19 22l-1-2.4-2.6-1 2.6-1L19 15z"/></svg></i> شركة الاخلاص</div>
+    <h1>تنظيف احترافي<span>يرجّع بيتك جديد</span></h1>
+    <p>تنظيف الأفران والمجالس والستائر في الرياض. فريق متخصص وأدوات ومواد آمنة على بيتك وعائلتك.</p>
+    <div class="chips"><b>أفران</b><b>مجالس</b><b>ستائر</b><b>كل أحياء الرياض</b></div>
+    <a class="btn pulse" data-msg="السلام عليكم، أبغى أعرف أسعار خدمات التنظيف" href="#">
+      <svg><use href="#wa"/></svg> اطلب عرض سعر عبر واتساب
+    </a>
+  </div>
 </header>
 
-<section class="hero">
-    <div class="container">
+<main class="wrap">
+  <section class="services" aria-label="خدماتنا">
+    <article class="svc">
+      <div class="svc-top">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/><rect x="7" y="12" width="10" height="5" rx="1"/></svg></div>
+        <h2>تنظيف الأفران</h2>
+      </div>
+      <p>إزالة الدهون والتراكمات المحروقة من الداخل والخارج حتى يرجع الفرن يلمع ويشتغل بكفاءة.</p>
+      <a class="btn" data-msg="السلام عليكم، أبغى خدمة تنظيف فرن" href="#"><svg><use href="#wa"/></svg> اطلب تنظيف الفرن</a>
+    </article>
 
-        <div class="offer">
-            🔥 خصم 30% لفترة محدودة
-        </div>
+    <article class="svc">
+      <div class="svc-top">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3v-5z"/><path d="M6 18v2M18 18v2"/></svg></div>
+        <h2>تنظيف المجالس والكنب</h2>
+      </div>
+      <p>غسيل عميق يشيل البقع والغبار والروائح من المجالس والكنب والسجاد بدون ما يتضرر القماش.</p>
+      <a class="btn" data-msg="السلام عليكم، أبغى خدمة تنظيف مجالس" href="#"><svg><use href="#wa"/></svg> اطلب تنظيف المجالس</a>
+    </article>
 
-        <h1>
-            شركة المسلم لعزل الخزانات والأسطح بالرياض
-        </h1>
+    <article class="svc">
+      <div class="svc-top">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 4h18"/><path d="M5 4c0 6-1 11-2 16h6c-1-5-2-10-2-16"/><path d="M15 4c0 6-1 11-2 16h6c-1-5-2-10-2-16"/></svg></div>
+        <h2>تنظيف الستائر</h2>
+      </div>
+      <p>تنظيف بالبخار والغسيل حسب نوع القماش، تفوح منها رائحة نظافة وتبان ألوانها من جديد.</p>
+      <a class="btn" data-msg="السلام عليكم، أبغى خدمة تنظيف ستائر" href="#"><svg><use href="#wa"/></svg> اطلب تنظيف الستائر</a>
+    </article>
+  </section>
 
-        <p>
-            عناية متكاملة لحماية منزلك ومبناك من تسربات المياه
-            والرطوبة من خلال خدمات عزل الأسطح والخزانات
-            باهتمام وجودة في التنفيذ.
-        </p>
+  <section class="why">
+    <h3>ليش شركة الاخلاص؟</h3>
+    <ul>
+      <li>فريق مدرّب يوصل لين بيتك في الرياض</li>
+      <li>مواد تنظيف آمنة وما تأذي الأسرة والأطفال</li>
+      <li>عرض سعر واضح قبل لا نبدأ، بدون مفاجآت</li>
+      <li>التزام بالموعد وشغل مرتب ونظيف</li>
+    </ul>
+  </section>
 
-        <div class="warranty">
-            🛡️ ضمان 10 سنوات على خدمات العزل
-        </div>
+  <section class="steps">
+    <h3>كيف تطلب الخدمة؟</h3>
+    <ol>
+      <li>تراسلنا على واتساب وتحدد الخدمة</li>
+      <li>ترسل صور أو تفاصيل بسيطة ونعطيك السعر</li>
+      <li>نحدد الموعد ونجي لين بابك</li>
+    </ol>
+  </section>
 
-        <div class="buttons">
+  <section class="final">
+    <h3>جاهز ترجّع النظافة لبيتك؟</h3>
+    <p>رسالة وحدة وتوصلك التفاصيل والسعر.</p>
+    <a class="btn" data-msg="السلام عليكم، أبغى أحجز خدمة تنظيف" href="#"><svg><use href="#wa"/></svg> تواصل معنا الآن</a>
+  </section>
+  <footer>شركة الاخلاص · الرياض</footer>
+</main>
 
-            <a class="btn whatsapp"
-            href="https://wa.me/966530091836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%B9%D8%B2%D9%84%20%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%A3%D8%B3%D8%B7%D8%AD%20%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%8C%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D8%A9%20%D9%85%D9%86%20%D8%AE%D8%B5%D9%85%2030%25."
-            target="_blank"
-            rel="noopener">
-                💬 تواصل عبر واتساب
-            </a>
+<a class="fab" data-msg="السلام عليكم، أبغى أستفسر عن خدمات التنظيف" href="#"><svg><use href="#wa"/></svg> تواصل عبر واتساب</a>
 
-            <a class="btn call" href="tel:+966530091836">
-                📞 اتصل بنا مباشرة
-            </a>
+<script>
+  // رقم واتساب بالصيغة الدولية (السعودية 966 + الرقم بدون الصفر)
+  var WA_NUMBER = "966545537991";
 
-        </div>
-
-    </div>
-</section>
-
-<section class="section">
-    <div class="container">
-
-        <h2 class="section-title">
-            خدماتنا في مجال العزل بالرياض
-        </h2>
-
-        <p class="section-desc">
-            نوفر حلول عزل تساعد على حماية المباني والخزانات من أضرار المياه.
-        </p>
-
-        <div class="services">
-
-            <div class="service">
-                <div class="service-icon">🏠</div>
-                <h3>عزل الأسطح</h3>
-                <p>
-                    تنفيذ خدمات عزل الأسطح للمساعدة في الحد من تسربات
-                    مياه الأمطار والرطوبة وحماية المباني.
-                </p>
-            </div>
-
-            <div class="service">
-                <div class="service-icon">💧</div>
-                <h3>عزل الخزانات</h3>
-                <p>
-                    الاهتمام بعزل الخزانات للمساعدة في منع التسربات
-                    وحماية جسم الخزان وإطالة عمره.
-                </p>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<section class="section advantages">
-    <div class="container">
-
-        <h2 class="section-title">
-            مميزات شركة المسلم
-        </h2>
-
-        <p class="section-desc">
-            هدفنا تقديم خدمة تلبي احتياجاتك وتساعدك على حماية ممتلكاتك.
-        </p>
-
-        <div class="advantages-grid">
-
-            <div class="advantage">
-                <span class="check">✓</span>
-                خصم 30% على خدمات العزل
-            </div>
-
-            <div class="advantage">
-                <span class="check">✓</span>
-                ضمان 10 سنوات
-            </div>
-
-            <div class="advantage">
-                <span class="check">✓</span>
-                خدمات عزل الأسطح والخزانات
-            </div>
-
-            <div class="advantage">
-                <span class="check">✓</span>
-                سهولة التواصل وطلب الخدمة
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<section class="special-offer">
-    <div class="container">
-
-        <h2>
-            احمِ منزلك من التسربات وابدأ الآن!
-        </h2>
-
-        <p>
-            استفد من خصم 30% وضمان 10 سنوات
-            على خدمات عزل الأسطح والخزانات بالرياض.
-        </p>
-
-        <p style="margin-top:15px;">
-            شركة المسلم لخدمات العزل
-        </p>
-
-    </div>
-</section>
-
-<footer>
-    جميع الحقوق محفوظة © شركة المسلم لعزل الخزانات والأسطح بالرياض
-</footer>
-
+  document.querySelectorAll('a[data-msg]').forEach(function(a){
+    a.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(a.getAttribute('data-msg'));
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.addEventListener('click', function(){
+      // حدث تحويل تيك توك عند الضغط على أي زر واتساب (يعمل بعد إضافة كود البيكسل)
+      try{
+        if (window.ttq) {
+          ttq.track('Contact');
+          ttq.track('ClickButton');
+        }
+      }catch(e){}
+    });
+  });
+</script>
 </body>
 </html>
