@@ -1,26 +1,526 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#10251f">
 
-<title>شركة الإخلاص | تنظيف وصيانة الأفران بالرياض</title>
+<title>شركة الإخلاص | تنظيف وصيانة الأفران والمجالس بالرياض</title>
+<meta name="description" content="شركة الإخلاص بالرياض لتنظيف وصيانة الأفران وتنظيف المجالس والستائر. خصم 30% لفترة محدودة. احجز الآن عبر واتساب.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <!-- TikTok Pixel Code Start -->
 <script>
 !function (w, d, t) {
-  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
-var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
-;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
-
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];
+  ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],
+  ttq.setAndDefer=function(t,e){
+    t[e]=function(){
+      t.push([e].concat(Array.prototype.slice.call(arguments,0)))
+    }
+  };
+  for(var i=0;i<ttq.methods.length;i++)
+    ttq.setAndDefer(ttq,ttq.methods[i]);
+  ttq.instance=function(t){
+    for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)
+      ttq.setAndDefer(e,ttq.methods[n]);
+    return e
+  };
+  ttq.load=function(e,n){
+    var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;
+    ttq._i=ttq._i||{};
+    ttq._i[e]=[];
+    ttq._i[e]._u=r;
+    ttq._t=ttq._t||{};
+    ttq._t[e]=+new Date;
+    ttq._o=ttq._o||{};
+    ttq._o[e]=n||{};
+    n=document.createElement("script");
+    n.type="text/javascript";
+    n.async=true;
+    n.src=r+"?sdkid="+e+"&lib="+t;
+    e=document.getElementsByTagName("script")[0];
+    e.parentNode.insertBefore(n,e)
+  };
 
   ttq.load('DC462M3C77U1013HFDKG');
   ttq.page();
 }(window, document, 'ttq');
 </script>
 <!-- TikTok Pixel Code End -->
-<!-- بعد كود البيكسل تأتي أكواد CSS -->
+
 <style>
-/* ضع هنا تنسيقات الصفحة الأصلية بالكامل */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root{
+  --dark:#10251f;
+  --green:#174b39;
+  --gold:#d6ad60;
+  --cream:#f8f5ed;
+}
+
+body{
+  font-family:'Cairo',sans-serif;
+  background:var(--cream);
+  color:#26342e;
+  line-height:1.8;
+}
+
+.container{
+  width:90%;
+  max-width:1150px;
+  margin:auto;
+}
+
+header{
+  background:var(--dark);
+  padding:15px 0;
+  border-bottom:1px solid rgba(214,173,96,.3);
+}
+
+.header-content{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+
+.logo{
+  color:white;
+  font-size:25px;
+  font-weight:900;
+}
+
+.logo span{
+  color:var(--gold);
+}
+
+.header-label{
+  color:#e9dfc9;
+  font-size:13px;
+  border:1px solid rgba(214,173,96,.4);
+  border-radius:30px;
+  padding:5px 13px;
+}
+
+.hero{
+  background:
+  linear-gradient(110deg,rgba(9,28,22,.96),rgba(15,53,39,.87)),
+  url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1600&q=85');
+  background-size:cover;
+  background-position:center;
+  color:white;
+  padding:85px 0 95px;
+  text-align:center;
+}
+
+.offer{
+  display:inline-block;
+  background:var(--gold);
+  color:#18251e;
+  padding:7px 23px;
+  border-radius:30px;
+  font-size:17px;
+  font-weight:900;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:clamp(29px,5vw,49px);
+  font-weight:900;
+  line-height:1.5;
+  margin-bottom:15px;
+}
+
+.hero h1 span{
+  color:var(--gold);
+}
+
+.hero p{
+  font-size:17px;
+  color:#e9eee9;
+  max-width:700px;
+  margin:0 auto 28px;
+}
+
+.discount{
+  font-size:75px;
+  font-weight:900;
+  color:var(--gold);
+  line-height:1.3;
+}
+
+.discount small{
+  font-size:30px;
+}
+
+.discount-text{
+  font-size:19px;
+  font-weight:700;
+  margin-bottom:24px;
+}
+
+.whatsapp-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  width:min(100%,350px);
+  background:#20bd68;
+  color:white;
+  text-decoration:none;
+  font-size:17px;
+  font-weight:900;
+  padding:15px 20px;
+  border-radius:12px;
+  box-shadow:0 8px 25px rgba(0,0,0,.2);
+  transition:.25s;
+}
+
+.whatsapp-btn:hover{
+  background:#159d53;
+  transform:translateY(-3px);
+}
+
+.whatsapp-btn svg{
+  width:25px;
+  height:25px;
+  fill:white;
+}
+
+.hero-note{
+  font-size:13px;
+  color:#d5e0d8;
+  margin-top:12px;
+}
+
+.services{
+  padding:75px 0;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.section-title h2{
+  font-size:32px;
+  color:var(--dark);
+  font-weight:900;
+}
+
+.section-title p{
+  color:#777;
+  margin-top:7px;
+}
+
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+}
+
+.service-card{
+  background:white;
+  border-radius:17px;
+  padding:30px 20px;
+  text-align:center;
+  border:1px solid #eee9dd;
+  box-shadow:0 8px 25px rgba(0,0,0,.04);
+  transition:.3s;
+}
+
+.service-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--gold);
+}
+
+.service-icon{
+  width:72px;
+  height:72px;
+  margin:0 auto 18px;
+  border-radius:50%;
+  background:#f4eee0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:34px;
+}
+
+.service-card h3{
+  color:var(--green);
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+.service-card p{
+  color:#777;
+  font-size:14px;
+}
+
+.why{
+  background:#eae8dd;
+  padding:65px 0;
+}
+
+.why-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  text-align:center;
+}
+
+.why-item{
+  padding:20px 10px;
+}
+
+.why-item strong{
+  display:block;
+  color:var(--green);
+  font-size:19px;
+  margin-bottom:6px;
+}
+
+.why-item p{
+  font-size:14px;
+  color:#666;
+}
+
+.final-cta{
+  background:var(--dark);
+  color:white;
+  text-align:center;
+  padding:65px 20px;
+}
+
+.final-cta h2{
+  font-size:30px;
+  margin-bottom:12px;
+}
+
+.final-cta p{
+  color:#d3ddd6;
+  margin-bottom:25px;
+}
+
+.final-cta .whatsapp-btn{
+  margin:auto;
+}
+
+footer{
+  background:#0b1b15;
+  text-align:center;
+  color:#b7c4bb;
+  padding:20px;
+  font-size:13px;
+}
+
+@media(max-width:768px){
+  .hero{
+    padding:65px 0 75px;
+  }
+
+  .hero p{
+    font-size:15px;
+  }
+
+  .service-grid{
+    grid-template-columns:1fr;
+  }
+
+  .why-grid{
+    grid-template-columns:1fr;
+    gap:5px;
+  }
+
+  .services{
+    padding:55px 0;
+  }
+
+  .section-title h2{
+    font-size:26px;
+  }
+
+  .discount{
+    font-size:65px;
+  }
+
+  .header-label{
+    font-size:11px;
+  }
+}
 </style>
 </head>
+
+<body>
+
+<header>
+  <div class="container header-content">
+    <div class="logo">الإخلاص <span>للخدمات</span></div>
+    <div class="header-label">خدمات منزلية بالرياض</div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container">
+
+    <div class="offer">عرض خاص لفترة محدودة</div>
+
+    <h1>
+      بيتك يستحق النظافة والاهتمام
+      <br>
+      <span>والإخلاص يهتم بكل التفاصيل</span>
+    </h1>
+
+    <p>
+      نوفر لك خدمات تنظيف وصيانة الأفران وتنظيف المجالس والستائر بالرياض
+      بعناية واهتمام لتستمتع ببيئة نظيفة ومريحة.
+    </p>
+
+    <div class="discount">30<small>%</small></div>
+    <div class="discount-text">خصم على خدماتنا لفترة محدودة</div>
+
+    <a class="whatsapp-btn whatsapp-link" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32">
+        <path d="M16 .5A15.4 15.4 0 0 0 2.8 23.9L.7 31.5l7.8-2A15.5 15.5 0 1 0 16 .5zm0 28.2a12.7 12.7 0 0 1-6.5-1.8l-.5-.3-4.6 1.2 1.2-4.5-.3-.5A12.7 12.7 0 1 1 16 28.7zm7-9.5c-.4-.2-2.1-1-2.4-1.1-.3-.1-.6-.2-.8.2-.3.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 3s1.3 3.5 1.5 3.8c.2.3 2.5 3.9 6 5.5.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5z"/>
+      </svg>
+      احجز خدمتك الآن عبر واتساب
+    </a>
+
+    <div class="hero-note">تواصل معنا الآن واستفسر عن العرض</div>
+
+  </div>
+</section>
+
+<section class="services">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>خدمات شركة الإخلاص</h2>
+      <p>نهتم بنظافة منزلك ونقدم لك خدمات متنوعة بعناية</p>
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🔥</div>
+        <h3>تنظيف الأفران</h3>
+        <p>تنظيف الأفران وإزالة الدهون والترسبات المتراكمة للمساعدة في استعادة نظافة الفرن.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🛠️</div>
+        <h3>صيانة الأفران</h3>
+        <p>خدمات صيانة الأفران ومعالجة الأعطال للمساعدة في الحفاظ على كفاءة التشغيل.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🛋️</div>
+        <h3>تنظيف المجالس</h3>
+        <p>تنظيف المجالس والعناية بالأقمشة للتخلص من الأوساخ والبقع والروائح.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🪟</div>
+        <h3>تنظيف الستائر</h3>
+        <p>تنظيف الستائر والعناية بها للمساعدة في استعادة مظهرها ونظافتها.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>لماذا تختار شركة الإخلاص؟</h2>
+      <p>اهتمام بالتفاصيل وحرص على رضا العميل</p>
+    </div>
+
+    <div class="why-grid">
+
+      <div class="why-item">
+        <strong>⭐ عناية واهتمام</strong>
+        <p>نحرص على تقديم الخدمة بعناية واهتمام بالتفاصيل.</p>
+      </div>
+
+      <div class="why-item">
+        <strong>🏠 خدمات متنوعة</strong>
+        <p>مجموعة من خدمات التنظيف والصيانة المنزلية.</p>
+      </div>
+
+      <div class="why-item">
+        <strong>💰 خصم 30%</strong>
+        <p>استفد من عرضنا الخاص واحجز خدمتك الآن.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+
+    <h2>لا تفوت عرض الخصم 30%!</h2>
+
+    <p>
+      سواء كنت تحتاج تنظيف الفرن أو صيانته أو تنظيف المجالس والستائر،
+      تواصل معنا الآن واحصل على تفاصيل الخدمة المناسبة لك.
+    </p>
+
+    <a class="whatsapp-btn whatsapp-link" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32">
+        <path d="M16 .5A15.4 15.4 0 0 0 2.8 23.9L.7 31.5l7.8-2A15.5 15.5 0 1 0 16 .5zm0 28.2a12.7 12.7 0 0 1-6.5-1.8l-.5-.3-4.6 1.2 1.2-4.5-.3-.5A12.7 12.7 0 1 1 16 28.7zm7-9.5c-.4-.2-2.1-1-2.4-1.1-.3-.1-.6-.2-.8.2-.3.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.2-.4.4-.6.1-.3 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.5-.3.4-1.2 1.2-1.2 3s1.3 3.5 1.5 3.8c.2.3 2.5 3.9 6 5.5.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2.1-.9 2.4-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5z"/>
+      </svg>
+      اطلب خدمتك واستفد من الخصم
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© شركة الإخلاص للخدمات المنزلية - الرياض</p>
+  <p>تنظيف وصيانة الأفران | تنظيف المجالس والستائر</p>
+</footer>
+
+<!-- WhatsApp Buttons and TikTok Contact Event -->
+<script>
+const phone = "966545537991";
+
+const message =
+"السلام عليكم ورحمة الله وبركاته 🌹\n"+
+"أرغب في الاستفادة من عرض الخصم 30% لدى شركة الإخلاص.\n"+
+"أحتاج الاستفسار عن الخدمة وحجز موعد.\n"+
+"ما هي تفاصيل العرض والأسعار المتاحة؟";
+
+const whatsappURL =
+"https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+
+document.querySelectorAll(".whatsapp-link").forEach(function(button){
+
+  button.href = whatsappURL;
+
+  button.addEventListener("click",function(){
+    if(typeof ttq !== "undefined"){
+      ttq.track("Contact");
+    }
+  });
+
+});
+</script>
+
+</body>
+</html>
